@@ -212,7 +212,7 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
   <div class="kpi-row">
     <div class="kpi-card navy"><div class="kpi-label">November Revenue</div><div class="kpi-value">R237,853</div><div class="kpi-sub">All channels</div></div>
     <div class="kpi-card teal"><div class="kpi-label">Gross Profit</div><div class="kpi-value">R140,733</div><div class="kpi-sub">After all cost of goods</div></div>
-    <div class="kpi-card navy"><div class="kpi-label">GP Margin</div><div class="kpi-value">59.2%</div><div class="kpi-sub">59c profit per R1 sold</div></div>
+    <div class="kpi-card navy"><div class="kpi-label">GP Margin</div><div class="kpi-value">59.2%</div><div class="kpi-sub">67.3% excluding courier</div></div>
     <div class="kpi-card teal"><div class="kpi-label">Total Inventory</div><div class="kpi-value">R430,121</div><div class="kpi-sub">November 2026</div></div>
     <div class="kpi-card navy"><div class="kpi-label">Boxes Sold</div><div class="kpi-value">621</div><div class="kpi-sub">All channels combined</div></div>
     <div class="kpi-card teal"><div class="kpi-label">Net Loss</div><div class="kpi-value">(R25,387)</div><div class="kpi-sub">After a R45,000 donation</div></div>
@@ -227,14 +227,14 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
     <div class="kpi-card teal"><div class="kpi-label">Net Profit</div><div class="kpi-value">R3,503</div><div class="kpi-sub">Ties to current year earnings</div></div>
   </div>
   <div class="sec-hdr"><h2>Revenue</h2><span class="sec-badge">Sales</span></div>
-  <div class="sec-commentary">Revenue of R237,853 was 45% ahead of October and the highest month since January. Takealot (R90,169) and Shopify (R73,802) led the growth, and resellers contributed R59,769. Black Friday played a big part: the BLACKFRIDAY15 code was used on 48 of the 105 Shopify orders, bringing in R34,103 after R8,901 of discounts, and the week of 24 to 30 November accounted for 36% of Shopify sales and 32% of Takealot units. GP margin was 59.2% (69.0% in October), mainly because COGS courier and fulfilment was R19,279 against R666 in October. The month closed with a net loss of R25,387 after a R45,000 donation; before the donation it made a profit of R19,613.</div>
+  <div class="sec-commentary">Revenue of R237,853 was 45% ahead of October and the highest month since January. Takealot (R90,169) and Shopify (R73,802) led the growth, and resellers contributed R59,769. Black Friday played a big part: the BLACKFRIDAY15 code was used on 48 of the 105 Shopify orders, bringing in R34,103 after R8,901 of discounts, and the week of 24 to 30 November accounted for 36% of Shopify sales and 32% of Takealot units. GP margin excluding COGS courier and fulfilment was 67.3% (69.4% in October). Including it, GP margin was 59.2% (69.0% in October), because that cost was R19,279 against R666 in October. The month closed with a net loss of R25,387 after a R45,000 donation; before the donation it made a profit of R19,613.</div>
   <div class="chart-grid-2">
     <div class="chart-card"><h3>Revenue by Month</h3><div class="chart-sub">Total across all channels (ZAR)</div><canvas id="novRevMonth"></canvas></div>
     <div class="chart-card"><h3>Revenue by Channel</h3><div class="chart-sub">Channel contribution each month (ZAR, stacked)</div><canvas id="novRevChannel"></canvas></div>
   </div>
   <div class="chart-grid-2">
     <div class="chart-card"><h3>Gross Profit vs Net Profit</h3><div class="chart-sub">After COGS (GP) and after all operating expenses (NP)</div><canvas id="novGpNp"></canvas></div>
-    <div class="chart-card"><h3>GP Margin % by Month</h3><div class="chart-sub">Gross profit as a percentage of revenue each month</div><canvas id="novGpMargin"></canvas></div>
+    <div class="chart-card"><h3>GP Margin % by Month</h3><div class="chart-sub">Gross profit as a percentage of revenue, including and excluding COGS courier and fulfilment</div><canvas id="novGpMargin"></canvas></div>
   </div>
   <div class="sec-hdr"><h2>Margin per Box</h2><span class="sec-badge">Unit economics</span></div>
   <div class="sec-commentary">After channel costs a 30-pack keeps about 66% of its price on Amazon, 60% through resellers, 58% on Takealot and 47% on Shopify. Black Friday discounts lowered average prices: a 30-pack averaged R408 on Takealot and R412 on Amazon, against the R429 list price. 15-packs keep less on Takealot and Shopify because fees and courier costs are much the same per order whatever the pack size.</div>
@@ -2203,6 +2203,7 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
   var TURN=[4.6, 0.9, 18.2, 5.7, 2.6, 1.0, 1.2, 0.9, 1.0, 2.7, 1.5, 1.8, 3.1], DSI=[79, 389, 20, 64, 141, 373, 296, 424, 357, 134, 242, 199, 116], GMROI=[-0.01, 0.5, 1.5, 0.46, 2.6, 2.1, 2.2, 1.9, 1.8, 2.6, 1.8, 4.1, 4.6];
   var BOX=[122, 237, 942, 362, 432, 332, 324, 238, 244, 633, 283, 502, 621];
   var C={navy:'#1a3a5c',teal:'#0099aa',dteal:'#007085',orange:'#e07b39',amber:'#f4b942',green:'#2e7d32',red:'#c00000',blue:'#1da1db',purple:'#7e57c2',grey:'#90a4ae'};
+  var GPMX=[null, null, null, null, 67.7, 68.1, 64.2, 69.4, 65.5, 49.8, 65.7, 69.4, 67.3]; // GP margin excluding COGS courier and fulfilment
   var TABS=[['nov',13],['oct',12],['sep',11],['aug',10],['july',9],['june',8],['may',7],['apr',6],['mar',5]];
   var charts=[], built={};
   var START=4; // charts show March 2026 onwards
@@ -2229,7 +2230,7 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
     mk(p+'GpNp',{type:'bar',data:{labels:lab,datasets:[
       {label:'Gross Profit',data:sl(GP,n),backgroundColor:C.teal},
       {label:'Net Profit',data:sl(NP,n),backgroundColor:C.navy}]},options:Object.assign({},baseOpts,{scales:moneyScale()})});
-    mk(p+'GpMargin',{type:'line',data:{labels:lab,datasets:[{label:'GP Margin %',data:sl(GPM,n),borderColor:C.teal,backgroundColor:'rgba(0,153,170,.12)',fill:true,tension:.3,pointRadius:3}]},options:Object.assign({},baseOpts,{plugins:{legend:{display:false}},scales:{x:{ticks:{font:{size:9}}},y:{min:0,max:100,ticks:{stepSize:20,font:{size:9},callback:function(v){return v+'%';}}}}})});
+    mk(p+'GpMargin',{type:'line',data:{labels:lab,datasets:[{label:p==='nov'?'Including courier':'GP Margin %',data:sl(GPM,n),borderColor:C.teal,backgroundColor:'rgba(0,153,170,.12)',fill:true,tension:.3,pointRadius:3}].concat(p==='nov'?[{label:'Excluding courier',data:sl(GPMX,n),borderColor:C.orange,backgroundColor:C.orange,fill:false,tension:.3,pointRadius:3}]:[])},options:Object.assign({},baseOpts,{plugins:{legend:{display:p==='nov',labels:{boxWidth:10,font:{size:9}}}},scales:{x:{ticks:{font:{size:9}}},y:{min:0,max:100,ticks:{stepSize:20,font:{size:9},callback:function(v){return v+'%';}}}}})});
     mk(p+'InvCat',{type:'bar',data:{labels:lab,datasets:[
       {label:'Electrolytes',data:sl(INV.elec,n),backgroundColor:C.teal},
       {label:'Sachets',data:sl(INV.sach,n),backgroundColor:C.navy},
