@@ -227,7 +227,7 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
     <div class="kpi-card teal"><div class="kpi-label">Net Profit</div><div class="kpi-value">R3,503</div><div class="kpi-sub">Ties to current year earnings</div></div>
   </div>
   <div class="sec-hdr"><h2>Revenue</h2><span class="sec-badge">Sales</span></div>
-  <div class="sec-commentary">November revenue of R237,853 was R73,976 (45%) ahead of October and the highest month since January. Takealot rose 46% to R90,169, its highest month so far. Shopify sales rose 69% to R73,802: R58,980 through Stitch, which has replaced Payfast as the Shopify checkout, and R14,822 still through Payfast. Resellers contributed R59,769 (R34,318 in October), Amazon R15,704, Yoco R6,963 and Makro R1,146. Sales returns and discounts of R9,700 were recorded for the first time and are deducted from revenue. Boxes sold rose to 621 from 502. GP margin was 59.2% against 69.0% in October. October's margin was lifted by timing, as noted in that month's commentary: COGS courier and fulfilment was R19,279 in November against R666 in October, and the returns and discounts also reduced November's margin. Gross margin only covers the product itself: Takealot fees (R15,553) and courier and delivery (R15,230) sit in operating expenses, and after these channel costs the business kept about 46% of revenue. The month closed with a net loss of R25,387 after a deductible donation of R45,000; before the donation the month made a profit of R19,613. Excluding the donation, operating expenses rose R2,784 to R121,120. Social media advertising rose to R32,923 from R22,406, but total marketing spend fell to R42,617 from R49,611 and was about 18% of revenue. Courier and delivery costs rose R2,903 to R15,230 with the higher online volume.</div>
+  <div class="sec-commentary">Revenue of R237,853 was 45% ahead of October and the highest month since January. Takealot (R90,169) and Shopify (R73,802) led the growth, and resellers contributed R59,769. GP margin was 59.2% (69.0% in October) as stock movement costs of R19,279 returned. The month closed with a net loss of R25,387 after a R45,000 donation; before the donation it made a profit of R19,613.</div>
   <div class="chart-grid-2">
     <div class="chart-card"><h3>Revenue by Month</h3><div class="chart-sub">Total across all channels (ZAR)</div><canvas id="novRevMonth"></canvas></div>
     <div class="chart-card"><h3>Revenue by Channel</h3><div class="chart-sub">Channel contribution each month (ZAR, stacked)</div><canvas id="novRevChannel"></canvas></div>
@@ -237,7 +237,7 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
     <div class="chart-card"><h3>GP Margin % by Month</h3><div class="chart-sub">Gross profit as a percentage of revenue each month</div><canvas id="novGpMargin"></canvas></div>
   </div>
   <div class="sec-hdr"><h2>Margin per Box</h2><span class="sec-badge">Unit economics</span></div>
-  <div class="sec-commentary">Every box earns a product margin of 70&ndash;77% at online prices and about 59% at reseller prices. What it keeps after channel costs depends on where it is sold: about 66&ndash;68% of the selling price on Amazon, 58&ndash;60% through resellers, 58% on 30-packs through Takealot and 47% on 30-packs through Shopify (Payfast and Stitch checkouts together). Average 30-pack prices on Takealot (R408) and Amazon (R412) were below the R429 list price because of promotional pricing during the month. Takealot's R15,553 of fees was spread over 257 units, R61 a unit against R69 in October. Each Shopify order also carries a courier cost of about R142 (R15,230 over 107 deliveries). 15-packs keep less on Takealot and Shopify because fees and courier costs are much the same per order whatever the pack size, so encouraging 30-pack sales on those channels lifts the margin without changing prices.</div>
+  <div class="sec-commentary">After channel costs a 30-pack keeps about 66% of its price on Amazon, 60% through resellers, 58% on Takealot and 47% on Shopify. 15-packs keep less on Takealot and Shopify because fees and courier costs are much the same per order whatever the pack size.</div>
   <div class="chart-grid-2">
     <div class="chart-card"><h3>Contribution per Box by Channel</h3><div class="chart-sub">Selling price less product cost and channel costs, November 2026 (ZAR)</div><canvas id="novMarginBox"></canvas></div>
     <div class="chart-card"><h3>Contribution as % of Price</h3><div class="chart-sub">Share of each sale kept after product and channel costs, November 2026</div><canvas id="novMarginPct"></canvas></div>
@@ -258,13 +258,13 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
   </table>
   <div class="tbl-foot">Shopify covers orders paid through both Stitch and Payfast. Its payment fees are estimated at October's rates, about 3.3% to 3.6% of the order value.</div>
   <div class="sec-hdr"><h2>Inventory</h2><span class="sec-badge">Stock</span></div>
-  <div class="sec-commentary">Total inventory rose R119,635 to R430,121 at 30 November, but very little of it can be sold yet. Electrolyte powder still waiting to be filled into sachets rose R159,579 to R264,277 as new powder was purchased, and outer boxes were R107,988. Finished sachet stock, the part that can actually be sold, fell R60,632 to R21,342. At November's rate of sale that covers about nine days, so filling the electrolyte powder into sachets is now urgent to avoid running out of stock.</div>
+  <div class="sec-commentary">Total inventory was R430,121, but R264,277 of it is electrolyte powder still to be filled into sachets. Finished sachets fell to R21,342, about nine days of sales, so filling is urgent.</div>
   <div class="chart-grid-2">
     <div class="chart-card"><h3>Inventory Value by Category</h3><div class="chart-sub">Closing balance at month end (ZAR, from Balance Sheet)</div><canvas id="novInvCat"></canvas></div>
     <div class="chart-card"><h3>Boxes Sold</h3><div class="chart-sub">Boxes sold per month, all pack sizes</div><canvas id="novBoxes"></canvas></div>
   </div>
   <div class="sec-hdr"><h2>Inventory KPIs</h2><span class="sec-badge">Efficiency</span></div>
-  <div class="sec-commentary">Turnover rose to 3.1x annualised from 1.8x and DSI shortened to 116 days from 199, because cost of sales almost doubled with the higher sales and the stock movement costs. GMROI was 4.6x annualised against 4.1x in October. Total stock still represents more than four months of cost of sales, above the 30&ndash;60 day target, but almost all of it is electrolyte powder and boxes; finished sachets alone cover about nine days.</div>
+  <div class="sec-commentary">Turnover rose to 3.1x from 1.8x and DSI shortened to 116 days from 199. GMROI was 4.6x, against 4.1x in October.</div>
   <div class="chart-grid-3">
     <div class="chart-card"><h3>Inventory Turnover (annualised)</h3><div class="chart-sub">Higher is better. Target: 4-6x per year</div><canvas id="novTurnover"></canvas></div>
     <div class="chart-card"><h3>Days Sales of Inventory (DSI)</h3><div class="chart-sub">Lower is better. Target: 30-60 days</div><canvas id="novDsi"></canvas></div>
@@ -279,13 +279,13 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
     </tbody>
   </table>
   <div class="sec-hdr"><h2>Cash Position</h2><span class="sec-badge">Liquidity</span></div>
-  <div class="sec-commentary">Closing cash rose to R87,249 from R53,763, a net inflow of R33,486. Operating cash flow was R33,561, with receipts of R224,947 against payments of R191,386. R196,145 went into stock purchases, matched by R196,070 of intercompany and loan funding. The Nedbank business account closed at R37,969, and a further R48,613 was sitting in the Takealot, Amazon, Payfast, Makro and Stitch accounts awaiting payout.</div>
+  <div class="sec-commentary">Closing cash rose to R87,249 from R53,763. Operating cash flow was R33,561, and R196,145 of stock purchases was covered by intercompany and loan funding.</div>
   <div class="chart-grid-2">
     <div class="chart-card"><h3>Cash and Bank Balance</h3><div class="chart-sub">Closing balance across all bank accounts at month end, net of overdraft (ZAR)</div><canvas id="novCash"></canvas></div>
     <div class="chart-card"><h3>Net Cash from Operations</h3><div class="chart-sub">Cash generated from trading activities each month (ZAR)</div><canvas id="novOpCash"></canvas></div>
   </div>
   <div class="sec-hdr"><h2>Delivery Footprint</h2><span class="sec-badge">Courier Guy</span></div>
-  <div class="sec-commentary">This section maps every Courier Guy delivery billed in Xero from March to November 2026: 512 deliveries, covering direct online and Yoco orders (Takealot and Amazon fulfil their own deliveries and are not included). The Western Cape accounts for 37% (Cape Town alone 30%) and Gauteng for 35% (Johannesburg 20%, Pretoria 13%), so together they take just over 70% of all deliveries. KwaZulu-Natal adds 10%, the remaining six provinces together make up 18%, and 1% are unallocated. November had 107 deliveries, up from 86 in October and the highest month since the data begins in November 2025. Gauteng again had more deliveries than the Western Cape, with 41 (Johannesburg 21, Pretoria 18) against 32 (Cape Town 28). The North West (9), Durban (8) and the Northern Cape (7) each had their highest month this financial year.</div>
+  <div class="sec-commentary">November had 107 deliveries, the highest month to date (86 in October). Gauteng (41) was ahead of the Western Cape (32). Since March the two provinces account for just over 70% of the 512 deliveries.</div>
   <div class="chart-grid-2">
     <div class="chart-card"><h3>Deliveries by Region</h3><div class="chart-sub">Total Courier Guy deliveries, Mar to Nov 2026</div><canvas id="novLocRegion"></canvas></div>
     <div class="chart-card"><h3>Deliveries vs Online Sales</h3><div class="chart-sub">Courier Guy deliveries per month against Shopify (Payfast and Stitch) and Yoco revenue (ZAR)</div><canvas id="novLocMonth"></canvas></div>
@@ -362,7 +362,7 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
   <div class="tbl-foot">Amounts are rounded to the nearest rand, so lines may not add exactly to totals.</div>
 
   <div class="sec-hdr"><h2>Balance Sheet: November 2026</h2><span class="sec-badge">BS</span></div>
-  <div class="sec-commentary">Accounts receivable rose R13,049 to R112,559. Accounts payable still shows a debit balance, down to R29,667 from R112,162. Electrolyte inventory rose R159,579 to R264,277 while finished sachets fell to R21,342. The loan from Chad for the creatine product rose R106,097 to R206,886, the Functionalx intercompany debit balance reduced to R4,736 from R17,141, and the trademark asset increased R9,100 to R22,730.</div>
+  <div class="sec-commentary">Electrolyte inventory rose R159,579 to R264,277. The loan from Chad for the creatine product rose to R206,886, and accounts payable still shows a debit balance of R29,667.</div>
   <table class="data-table">
     <thead><tr><th>Account</th><th>30 Nov 2026</th><th>31 Oct 2026</th><th>Change</th></tr></thead>
     <tbody>
@@ -407,7 +407,7 @@ body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#eef2f7;color:
   </table>
 
   <div class="sec-hdr"><h2>Aged Debtors: November 2026</h2><span class="sec-badge">AR</span></div>
-  <div class="sec-commentary">Accounts receivable closed at R112,559 at 30 November 2026, up from R99,511. Wellness Warehouse (Pty) Ltd owes R89,699, which is 80% of the book: the R73,056 invoice from 25 August is now past its due date by less than a month, and a further R16,644 is current. Premed (Pty) Ltd's R9,049 is also less than a month overdue. Together the overdue balances are R82,105, or 73% of the book, and should be followed up. Milnerton Spar (R7,001) and Sea Point Spar (R6,810) are current. Nothing is more than a month overdue.</div>
+  <div class="sec-commentary">Receivables were R112,559. Wellness Warehouse owes R89,699 (80% of the book), of which R73,056 is now overdue by less than a month. Premed's R9,049 is also overdue.</div>
   <table class="data-table">
     <thead><tr><th>Customer</th><th>Current</th><th>&lt; 1 Month</th><th>1 Month</th><th>2 Months</th><th>3 Months</th><th>Older</th><th>Total</th></tr></thead>
     <tbody>
